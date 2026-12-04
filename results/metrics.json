@@ -1,0 +1,39 @@
+{
+  "n_images": 1797,
+  "split": [
+    1077,
+    360,
+    360
+  ],
+  "n_test_errors_cnn": 4,
+  "results": [
+    {
+      "model": "Logistic regression",
+      "val_accuracy": 0.9722,
+      "test_accuracy": 0.9583,
+      "test_macro_f1": 0.9577,
+      "parameters": null
+    },
+    {
+      "model": "Random forest",
+      "val_accuracy": 0.9778,
+      "test_accuracy": 0.9583,
+      "test_macro_f1": 0.9579,
+      "parameters": null
+    },
+    {
+      "model": "MLP (2\u00d7128, BatchNorm, Dropout)",
+      "val_accuracy": 0.9917,
+      "test_accuracy": 0.9833,
+      "test_macro_f1": 0.983,
+      "parameters": 26634
+    },
+    {
+      "model": "Small CNN (2 conv layers)",
+      "val_accuracy": 1.0,
+      "test_accuracy": 0.9889,
+      "test_macro_f1": 0.9887,
+      "parameters": 38378
+    }
+  ]
+}
